@@ -8,6 +8,10 @@ Il faut pouvoir afficher la liste des jeux complète (pour les comptes administr
 
 Il faut un écran pour gérer les mouvements de jeux (entrée/sortie)
 ## 2- Planning
+Gerer le planning animateur
+Chaque benevoles peut depuis l'appli donner ses dispo pour une journée specifique.
+Il peut egalement se desinscrire d'une soirée, si c'est le cas que et que c'est dans pas longtemps, envoyer une notifs pour rechercher le remplacement.
+
 ## 3- Animateurs
 Il faut une page de trombi des bénévoles actifs. Page accessible en lecture pour les comptes bénévoles et comptes partenaires.
 Il faut un accès admin sur cette page (ou une autre) pour ajouter/activer/désactiver un bénévole, modifier la photo, numéro de téléphone/email par exemple.
