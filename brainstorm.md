@@ -1,6 +1,12 @@
 # Pistes de réflexions et idées en vrac
 
 ## 1- Jeux
+Cœur du premier module, c'est la fonctionnalité qu'on a besoin en priorité.
+On a besoin d'une gestion de jeux nous permette de savoir en permanence où se trouve un jeux et dans quel état; à qui appartient ce jeux, qui l'a emprunté.
+
+Il faut pouvoir afficher la liste des jeux complète (pour les comptes administrant); la liste des jeux présents au dé (ou sur animation) pour les adhérents; pour les animateurs.. à voir selon le cas.
+
+Il faut un écran pour gérer les mouvements de jeux (entrée/sortie)
 ## 2- Planning
 ## 3- Animateurs
 Il faut une page de trombi des bénévoles actifs. Page accessible en lecture pour les comptes bénévoles et comptes partenaires.
