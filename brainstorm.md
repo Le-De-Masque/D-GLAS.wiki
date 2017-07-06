@@ -21,8 +21,19 @@ Chaque bénévole doit pouvoir modifier ses propres infos.
 Chaque bénévole doit pouvoir indiquer quels jeux il est capable d'expliquer.
 
 ## 4- Bar
+Besoin d'avoir une liste des courses fiable
+
 ## 5- Accès adhérents
+Dans une version lointaine, permettre l’accès aux adhérents de l'appli. Leurs accès sera réservé au planning des animations, listings des jeux disponibles le soir même ou sur un événement, liste des jeux disponibles que les bénévoles du soir puisse expliquer, avec tri sur le nombre de joueurs/ type de jeu..
+permettre l'acces à ses propres donnée en autorisant les modifications
+avoir un boutons d'inscription/desincription à la newsletter en relation avec mailchimp
+
 ## 6- Adhésions
+Gérer l'adhésions direct depuis l'appli
+récupération du dernier numéros d’adhérents
+garder le numéro d'un an sur l'autre pour une même personne
+lier l’adhésion à mailchimp pour inscription immédiate dans la newsletter
+
 ## 7- Fiches techniques et formations
 Il serait intéressant d'avoir un module de rappel avec toutes les informations nécessaires au bénévole pendant une soirée. 
 
